@@ -1,6 +1,6 @@
 # Hi, I'm FUNOMENON ⚡
 
-Full-stack developer building and launching web products, with security built in from the start.
+Full-stack developer and cybersecurity enthusiast.. I build, launch, and maintain web products, from database to interface. Focused on security & reliability.
 
 ## 🛠️ Tech I Use
 - **Frontend:** React, JavaScript, [HTML/CSS, TypeScript]
